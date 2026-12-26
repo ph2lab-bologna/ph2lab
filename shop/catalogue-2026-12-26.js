@@ -62,7 +62,9 @@ const catalogueAdditions20261226={
         "Indossata"
       ],
       "color": "Bianco",
-      "coverView": "rear"
+      "coverView": "rear",
+      "coverScale": 1.7951,
+      "coverScaleMobile": 1.7502
     },
     {
       "id": "art_bocche",
@@ -75,7 +77,9 @@ const catalogueAdditions20261226={
         "Fronte",
         "Retro"
       ],
-      "color": "Bianco"
+      "color": "Bianco",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph232",
@@ -89,7 +93,9 @@ const catalogueAdditions20261226={
         "Retro",
         "Indossata"
       ],
-      "color": "Bianco"
+      "color": "Bianco",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph233",
@@ -103,7 +109,9 @@ const catalogueAdditions20261226={
         "Retro",
         "Indossate · taschino chiuso e aperto"
       ],
-      "color": "Bianco / Sport Grey"
+      "color": "Bianco / Sport Grey",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph234",
@@ -117,7 +125,9 @@ const catalogueAdditions20261226={
         "Retro",
         "Indossata"
       ],
-      "color": "Bianco"
+      "color": "Bianco",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph235",
@@ -130,7 +140,9 @@ const catalogueAdditions20261226={
         "Fronte",
         "Indossata"
       ],
-      "color": "Nero"
+      "color": "Nero",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph236",
@@ -144,7 +156,9 @@ const catalogueAdditions20261226={
         "Retro",
         "Indossata"
       ],
-      "color": "Bianco"
+      "color": "Bianco",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph237",
@@ -159,7 +173,9 @@ const catalogueAdditions20261226={
       ],
       "color": "Nero",
       "coverView": "rear",
-      "coverIndex": 0
+      "coverIndex": 0,
+      "coverScale": 1.7951,
+      "coverScaleMobile": 1.7502
     },
     {
       "id": "art_ph238",
@@ -173,7 +189,9 @@ const catalogueAdditions20261226={
         "Retro",
         "Indossata"
       ],
-      "color": "Bianco"
+      "color": "Bianco",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     },
     {
       "id": "art_ph231",
@@ -186,7 +204,9 @@ const catalogueAdditions20261226={
         "Fronte",
         "Indossata"
       ],
-      "color": "Nero"
+      "color": "Nero",
+      "coverScale": 1.7742,
+      "coverScaleMobile": 1.7298
     }
   ],
   "colors": {
@@ -199,5 +219,62 @@ const catalogueAdditions20261226={
     "PH237": "Nero",
     "PH238": "Bianco",
     "PH231": "Nero"
+  }
+};
+const catalogueMockupFraming20261226={
+  "catalogue-media/2026-12-26/white-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/bologna-location-back.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1528
+  },
+  "catalogue-media/2026-12-26/you-and-me-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/i-want-you-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/pocket-love-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/love-job-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/aqua-splash-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/kanji-sutra-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/never-look-back-back.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1528
+  },
+  "catalogue-media/2026-12-26/pussy-code-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
+  },
+  "catalogue-media/2026-12-26/69-front.webp": {
+    "width": 2400,
+    "height": 1800,
+    "garmentHeight": 1546
   }
 };
