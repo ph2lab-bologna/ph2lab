@@ -1,0 +1,1047 @@
+{
+  "settings": {
+    "email": "info@ph2lab.com",
+    "whatsapp": "393937570710",
+    "purchaseMode": "contact",
+    "verifiedOn": "2026-12-30",
+    "hiddenIds": []
+  },
+  "categories": {
+    "all": "Tutti",
+    "lampade": "Lampade ZeLab",
+    "usato": "Vintage & usato",
+    "cards": "Carte sportive",
+    "album": "Album & figurine",
+    "robot": "Robot vintage",
+    "arte": "Arte",
+    "oggetti": "Altri oggetti"
+  },
+  "products": [
+    {
+      "id": "11349063095",
+      "title": "SPERANZÀUS — Lampada robot in metallo",
+      "priceCents": 9900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "ZeLab",
+      "category": "lampade",
+      "size": "",
+      "images": [
+        "images/11349063095.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11349063095",
+      "verifiedOn": "2026-12-30",
+      "description": "“Speranzoso”. Una lampada-scultura realizzata a mano a Bologna con raccordi idraulici e componenti metallici recuperati. Seduto con le gambe distese e la testa leggermente sollevata, questo piccolo robot sembra aspettare fiducioso qualcosa di bello. Le tracce del recupero e della lavorazione rendono ogni dettaglio parte della sua identità.",
+      "details": {
+        "Realizzazione": "Pezzo unico artigianale",
+        "Materiali": "Raccordi idraulici e componenti metallici recuperati",
+        "Portalampada": "E14 · Lampadina LED consigliata",
+        "Stile": "Industriale, con struttura e giunzioni a vista"
+      },
+      "safety": "Solo per interni, in ambienti asciutti. Scollegare la spina prima della pulizia o della sostituzione della lampadina. Non coprire. Tenere lontano da acqua, umidità, fonti di calore e materiali infiammabili. Non è un giocattolo: tenere fuori dalla portata dei bambini. Non usare se cavo, spina o componenti elettrici sono danneggiati."
+    },
+    {
+      "id": "9969177267",
+      "title": "SCALASTRÈ — Lampada-scultura in metallo",
+      "priceCents": 8500,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "ZeLab",
+      "category": "lampade",
+      "size": "",
+      "images": [
+        "images/9969177267-1.jpeg",
+        "images/9969177267-2.jpeg",
+        "images/9969177267-3.jpeg",
+        "images/9969177267-4.jpeg",
+        "images/9969177267-5.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9969177267",
+      "verifiedOn": "2026-12-30",
+      "description": "Dal dialetto bolognese: “sgangherato”. Una lampada-scultura assemblata a mano a Bologna con raccordi idraulici in ghisa zincata e metallo recuperato. La testa storta e ammaccata lascia passare la luce attraverso fori e aperture irregolari. Graffi e imperfezioni fanno parte del carattere di questo pezzo unico.",
+      "details": {
+        "Realizzazione": "Pezzo unico artigianale",
+        "Dimensioni": "Circa 29 cm di altezza × 21 cm di larghezza",
+        "Portalampada": "E14 · LED consigliata, lampadina non inclusa",
+        "Alimentazione": "230 V AC, 50 Hz · Spina europea",
+        "Accensione": "Interruttore sul cavo"
+      },
+      "safety": "Solo per interni, in ambienti asciutti. Scollegare la spina prima della pulizia o della sostituzione della lampadina. Non coprire. Tenere lontano da acqua, umidità, fonti di calore e materiali infiammabili. Non è un giocattolo: tenere fuori dalla portata dei bambini. Non usare se cavo, spina o componenti elettrici sono danneggiati."
+    },
+    {
+      "id": "11373343641",
+      "title": "NBA Upper Deck Rare Blank Back 91–92 — 9 Hologram Cards (Michael Jordan)",
+      "priceCents": 3900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "images/11373343641.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11373343641",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11300493220",
+      "title": "Conosciamo il Mondo — Album Flash 1981, quasi completo (−2)",
+      "priceCents": 2900,
+      "condition": "Buone",
+      "isNew": false,
+      "brand": "Flash",
+      "category": "album",
+      "size": "",
+      "images": [
+        "images/11300493220.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11300493220",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11298150866",
+      "title": "Cappello baseball Upper Deck vintage anni ’90, beige e verde",
+      "priceCents": 6900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "usato",
+      "size": "Taglia unica",
+      "images": [
+        "images/11298150866.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11298150866",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11290584630",
+      "title": "Cuffia Etro Milano vintage in lana, stile peruviano chullo",
+      "priceCents": 9900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Etro",
+      "category": "usato",
+      "size": "Taglia unica",
+      "images": [
+        "images/11290584630.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11290584630",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11249675062",
+      "title": "Adesivo Fiat Panda “La mia Panda suona il rock” — 10 × 6,5 cm",
+      "priceCents": 450,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "",
+      "category": "oggetti",
+      "size": "",
+      "images": [
+        "images/11249675062.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11249675062",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11203787219",
+      "title": "Daitarn 3 Clover Push — Robot die-cast vintage anni ’80 con accessori",
+      "priceCents": 8900,
+      "condition": "Buone",
+      "isNew": false,
+      "brand": "Clover",
+      "category": "robot",
+      "size": "",
+      "images": [
+        "images/11203787219.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11203787219",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11198989803",
+      "title": "Force Commander + Oberon — Micronauti GiG Mego 1977",
+      "priceCents": 8900,
+      "condition": "Discrete",
+      "isNew": false,
+      "brand": "Mego",
+      "category": "robot",
+      "size": "",
+      "images": [
+        "images/11198989803.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11198989803",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11198788775",
+      "title": "Green Baron — Micronauti GiG Mego 1977, robot magnetico",
+      "priceCents": 8900,
+      "condition": "Buone",
+      "isNew": false,
+      "brand": "Mego",
+      "category": "robot",
+      "size": "",
+      "images": [
+        "images/11198788775.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11198788775",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11198349555",
+      "title": "S.T.A.R. The Black Hole — Robot magnetico GiG 1980 / Disney 1979",
+      "priceCents": 11900,
+      "condition": "Buone",
+      "isNew": false,
+      "brand": "",
+      "category": "robot",
+      "size": "",
+      "images": [
+        "images/11198349555.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11198349555",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11180883263",
+      "title": "Michael Jordan “Rare Air” — Press kit Upper Deck 1994 con carta",
+      "priceCents": 9900,
+      "condition": "Buone",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "images/11180883263.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11180883263",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11157888270",
+      "title": "Upper Deck 1998 — 5 sagome Spagna 20 cm: Raúl, Guerrero, Kiko",
+      "priceCents": 6900,
+      "condition": "Nuovo con cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "images/11157888270.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11157888270",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "11157474124",
+      "title": "Juventus Centenario 1897–1997 — Cofanetto Upper Deck 45 cards",
+      "priceCents": 5900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "images/11157474124.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/11157474124",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10882520775",
+      "title": "NBA Upper Deck Rare Blank Back 91–92 — 9 Hologram Cards (Michael Jordan)",
+      "priceCents": 3900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "images/10882520775.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10882520775",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10811695455",
+      "title": "Borsa porta PC Indigo Italy Torino, nera, fino a 16″, con cartellini",
+      "priceCents": 2700,
+      "condition": "Nuovo con cartellino",
+      "isNew": true,
+      "brand": "Indigo",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "images/10811695455.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10811695455",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10599130650",
+      "title": "Coppia inserti vintage l’Unità Sprint ’71 e ’72 — Panini Ciclismo",
+      "priceCents": 4500,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Panini",
+      "category": "album",
+      "size": "",
+      "images": [
+        "images/10599130650.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10599130650",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10598488804",
+      "title": "Gianni Rossetti ’74 — Quadro a olio su tela, 40 × 30 cm",
+      "priceCents": 13900,
+      "condition": "Buone",
+      "isNew": false,
+      "brand": "",
+      "category": "arte",
+      "size": "",
+      "images": [
+        "images/10598488804.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10598488804",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10578604408",
+      "title": "Cappello Prada vintage in nylon marrone con paraorecchie",
+      "priceCents": 21900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Prada",
+      "category": "usato",
+      "size": "S",
+      "images": [
+        "images/10578604408.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10578604408",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10576861797",
+      "title": "33 ristampe Calciatori Panini l’Unità 1961/62–1993/94 — Raccolta completa",
+      "priceCents": 5900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Panini",
+      "category": "album",
+      "size": "",
+      "images": [
+        "images/10576861797.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10576861797",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10535625213",
+      "title": "Calcio Flash ’84 1983/84 — Album incompleto",
+      "priceCents": 3900,
+      "condition": "Discrete",
+      "isNew": false,
+      "brand": "Flash",
+      "category": "album",
+      "size": "",
+      "images": [
+        "images/10535625213.jpeg"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10535625213",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10535537519",
+      "title": "Calcio Flash ’83 1982/83 — Album quasi completo, mancano 17 figurine",
+      "priceCents": 5900,
+      "condition": "Discrete",
+      "isNew": false,
+      "brand": "Flash",
+      "category": "album",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00437_Gi87Ke2zCrjY1oastm1qqkBX/310x430/5a8a7810.jpeg?s=b3d974aad74b4dcbefa887157d44d4434c8d439e"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10535537519",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10518697463",
+      "title": "Michael Jordan 1998 — Upper Deck Black Diamond Sample 0000",
+      "priceCents": 4900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_00684_PcwA56Rz9JVJECgR5kMxsvoM/310x430/a4937b82.jpeg?s=225965e2586598bf86713f1d7148f2798b1733be"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10518697463",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10401192607",
+      "title": "10 cards NBA 93–94 — Upper Deck 3-D Standouts Hologram, TD1–TD10",
+      "priceCents": 4900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/04_02202_gvpnd3UAZCVpovLscBhtDrBp/310x430/d7e63d24.jpeg?s=d90b7d76a67714b57f6cead4cbf021959bf1e384"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10401192607",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "10195358153",
+      "title": "Abito lungo elegante nero con paillettes Isabel Garcia",
+      "priceCents": 4900,
+      "condition": "Nuovo con cartellino",
+      "isNew": true,
+      "brand": "Isabel Garcia",
+      "category": "usato",
+      "size": "L / IT 44 / EU 40",
+      "images": [
+        "https://images1.vinted.net/t/02_0236e_edHgBjYbziVGJErNgsQRZEfF/310x430/c1143a7a.jpeg?s=d5a53ec8944adb7d06aac3e69ecc4744a013886f"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/10195358153",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901261137",
+      "title": "Dan Marino 1998 — Upper Deck Black Diamond #13 Sample, Miami Dolphins",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_00b90_33CaWPvmKQzT98M5DFiBnPEV/310x430/c9bb6cdf.jpeg?s=73d0ae5620b8e651fb0f4f79af3f5ee18759a3a2"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901261137",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901582228",
+      "title": "Troy Aikman 1998 — SPx Finite #8 Sample, Dallas Cowboys",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_01503_pY2BGjoxHqm2V4KopiyJCJXk/310x430/e1c5e780.jpeg?s=6a71c5a10255aa2094c6df2f358289bd093ee978"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901582228",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901471691",
+      "title": "Wayne Gretzky 1996–97 — SPx #30 Sample, New York Rangers, die-cut",
+      "priceCents": 4900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_01901_NEyjnt1kocBk4PUzECs66113/310x430/d722cf85.jpeg?s=6c17b9cf95f68621be15870b2207b7e08a3f0f9e"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901471691",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901341700",
+      "title": "Wayne Gretzky 1997–98 — SPx Finite #SPX99 Sample, New York Rangers",
+      "priceCents": 3400,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/01_0239a_zKgY2RX7d1im8xEHo5uvYyi2/310x430/7e28aad8.jpeg?s=6d51f6343b394229539dd8ec04ccbcb16f04ce94"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901341700",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901317054",
+      "title": "Wayne Gretzky 1997–98 — Black Diamond #180 Sample, New York Rangers",
+      "priceCents": 4900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/03_01b04_FUpLSFvz2U5whd2wpP4ndpcG/310x430/6f27ed82.jpeg?s=fe60ad7c1e088b01ae29fd5d052fc4a955471a50"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901317054",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901297250",
+      "title": "Dan Marino 1998 — SP Authentic #AE13 Sample, Miami Dolphins",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/01_0076a_m5NmZ1b8caVKAtc5tMvMxN3z/310x430/0c3c994c.jpeg?s=3417a522b24988e7d2a18d65c619a6a80ed974f3"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901297250",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901282534",
+      "title": "Dan Marino 1998 — NFL Extreme Radiance #234 Sample, Miami Dolphins",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_02353_pMJoUm1ydrQNHLpt41XxYrG7/310x430/f915619e.jpeg?s=6e186d7cf7f993acbe923fd77a5756159b2fb031"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901282534",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901160167",
+      "title": "Dan Marino 1998 — Upper Deck UD3 Upper Realm #13 Sample",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_01160_KSSnNiUPsaiHHL14xm2bVnSS/310x430/8700b056.jpeg?s=c6cfde8ba74c566a332d8006f6dbbd9193c99108"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901160167",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901129107",
+      "title": "Ken Griffey Jr. 1998 — SP Authentic #123 Sample, Seattle Mariners",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00295_2wGqjYJETAv3Km3QihZHgiRh/310x430/13e623a2.jpeg?s=b1199e3b488b90eaab92827bd5dee267cf6d232d"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901129107",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9901091280",
+      "title": "Ken Griffey Jr. 1997 — PowerCorps Sample Technology FX60, 590/2000",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00515_2pb2y2fTpVLpjX7j7uqMSGr8/310x430/96eaa62f.jpeg?s=712fb05ac4db187270ac2cb7c09ddaf1d552a8ac"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9901091280",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9150729335",
+      "title": "Cravatta vintage nera in seta 100%, Made in Italy",
+      "priceCents": 1900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Vintage Dressing",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/04_00f9b_4SvxfLQY3RCYnCw4efh8oEBk/310x430/e736cbab.jpeg?s=2cd4b0e63e5e3e98dc799f14cf96694ac7e1f6b3"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9150729335",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9150698084",
+      "title": "Cravatta Greg & Leo vintage, seta 100%, fantasia floreale retrò",
+      "priceCents": 3400,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Greg & Leo",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_01bab_a299u3Wuay4fCWw6uAnY88CU/310x430/3e6dc26e.jpeg?s=d1c7f2721cdfaea9118ba163bd1b704b21caff8f"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9150698084",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9150652544",
+      "title": "Cravatta André vintage, seta 100%, rosa e bianca regimental",
+      "priceCents": 2390,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/03_01aca_3qEFTu21WCwMYY8fpfKm33Zj/310x430/6c36e9c0.jpeg?s=f2aab02ee306d993b276f98f715edc135555ff26"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9150652544",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9150645369",
+      "title": "Cravatta André vintage, seta 100%, righe azzurre, blu e arancio",
+      "priceCents": 2400,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_0055b_tgGQGjqQR9UBLGW4LuxM4L6o/310x430/c4f0103a.jpeg?s=886fe3b223fb0278479a35198a13ede97409fd67"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9150645369",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9149673112",
+      "title": "Cravatta André vintage, seta 100%, rosa pastello geometrica",
+      "priceCents": 1990,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/04_01e3e_8SPYhwzSgpNZvmGdqbocVXu1/310x430/2e552fd8.jpeg?s=3ce46c5645a8bbf2697169af258216e8baa3686f"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9149673112",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9149551986",
+      "title": "Cravatta André vintage, seta 100%, grigio argento",
+      "priceCents": 2400,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_02680_u279Uq2YJScMjmtXbDPhsaY4/310x430/9f7ae0d2.jpeg?s=b7f19eb6b524d37e569e7cbdb87cb6591ce584d9"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9149551986",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9149454466",
+      "title": "Cravatta vintage, seta 100%, blu geometrica, Made in Italy",
+      "priceCents": 1700,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Vintage Dressing",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00502_aaWyypK563LHxtkijJRoPNYY/310x430/faeab4f4.jpeg?s=86e460d6a793c9f3ca3e2560ad480334ae114854"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9149454466",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9149320989",
+      "title": "Cravatta André vintage, seta 100%, verde menta a righe",
+      "priceCents": 2190,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_02285_xydXhNkCmuh9X6ax7hKPFcqj/310x430/9b88b76f.jpeg?s=10e6887001acd267eea100de7c6f76dc1adc11b3"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9149320989",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9149180824",
+      "title": "Cravatta Marco Conti vintage, seta 100%, geometrica blu e rossa",
+      "priceCents": 1990,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Marco Conti",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_016f8_mKdj8gzg5jvzMkE2ivuqBDFg/310x430/11157eec.jpeg?s=b3ba3435d93d01c0121069989d474ded8ce810b0"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9149180824",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9145515153",
+      "title": "Cravatta André vintage, seta 100%, righe regimental",
+      "priceCents": 2400,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_010e8_3jZrNg8iVdByzsUoFYkeWnrj/310x430/dacfc3ed.jpeg?s=94de78706c73ec0ec183f5f0d254d42734647d98"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9145515153",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9134565592",
+      "title": "Cravatta Greg & Leo vintage, seta 100%, fantasia paisley",
+      "priceCents": 2990,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Greg & Leo",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00d54_tQJCd7wWTvvn42Ydt1KJQon5/310x430/e8bb2ae6.jpeg?s=dbc39d64de451f84dec3c0e22cab28d7837eeeb3"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9134565592",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9134551775",
+      "title": "Cravatta Lucio Lamberti vintage, arancione a fantasia geometrica",
+      "priceCents": 2700,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Lucio Lamberti",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00d51_s6Ssw3XL3Xd8tPEenQNd3mjv/310x430/90bbaa19.jpeg?s=0cfc54a7ef9fce336c29ba56fc551aa8216caaad"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9134551775",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9126285294",
+      "title": "Jeff Gordon 1998 — Maxximum Steel Chariots S-24 Nascar Card",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_005e3_W2igY44WJyyXYwtA6abzyoGz/310x430/5ee07380.jpeg?s=2fb4a303e0ed5ceaa8697a451866c0292045f110"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9126285294",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9126283047",
+      "title": "Ken Griffey Jr. 1998 — Upper Deck SPx Power Passion #P1 Insert",
+      "priceCents": 2900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_0223a_wDbb31V9dU6EFYJ22vCoEZtv/310x430/01ef363d.jpeg?s=f7e2ebc3afb9be80925ef7650c828108fe1b4f9b"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9126283047",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9117681108",
+      "title": "Michael Jordan 1997–98 — Upper Deck SP Authentic Card Promo",
+      "priceCents": 3900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_01056_BYncYz2LYFb5tERwwcR8U727/310x430/d69673d8.jpeg?s=0b4cf3eb28300ef521ecd3b6b2e451dcdcc75590"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9117681108",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9117673349",
+      "title": "Michael Jordan 1998 — SPx Finite RAR Card Promo “0000/0000”, S1",
+      "priceCents": 4500,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/04_018d1_9kDDvMmQcZg9KgV3P6Xz5xQX/310x430/a1347c7b.jpeg?s=4adb620b170e095bf1b0dd5d18602c6581a4298d"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9117673349",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9116542794",
+      "title": "1. FC Kaiserslautern 1998 — Box Set Upper Deck, edizione limitata n. 244",
+      "priceCents": 4400,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_01115_TVuUKhdgahJpoSfhfDpX1ph6/310x430/aca7580f.jpeg?s=d387a2380215dc150a262635c55cfc266bd01812"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9116542794",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9090363421",
+      "title": "Selección Española — Hacia el Mundial 98, Box Set Upper Deck 45 cards",
+      "priceCents": 3900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_0018f_W1MyHrzz4mUpGWR45t3eQHf9/310x430/ab4ca614.jpeg?s=036179a84777400f7323a77ff4de01e794112209"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9090363421",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9023040878",
+      "title": "Cravatta bianca Gianluca G. Moda Uomo",
+      "priceCents": 1900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Gianluca Moda",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_00148_otG8zY3TW6Tb32wUMPZcqLhS/310x430/10334df3.jpeg?s=688e71e6a3b1ade2c6c877bb818ca60ddba07b06"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9023040878",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "9022964565",
+      "title": "Cravatta sartoriale André, pura seta 100%, con cartellino",
+      "priceCents": 2400,
+      "condition": "Nuovo con cartellino",
+      "isNew": true,
+      "brand": "André",
+      "category": "usato",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_00a7c_aKH6q9DbjXwaYaStjRT2TyKP/310x430/0cc9d70c.jpeg?s=b09dd9440a1378856a18f19bf2fa3903f0a2e891"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/9022964565",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "8798699401",
+      "title": "F. Vastano — Quadro dipinto a olio su tela",
+      "priceCents": 17000,
+      "condition": "Discrete",
+      "isNew": false,
+      "brand": "",
+      "category": "arte",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_007ec_fXhxhTtRmNXNedux97K5wPHG/310x430/6ca2ad7b.jpeg?s=f9b3ed921847ec209bc60b13f6445368cd4a65c4"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/8798699401",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "5497750790",
+      "title": "1. FC Nürnberg — Box Set Upper Deck 45 trading cards",
+      "priceCents": 3900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_00d84_WcHoAYDpFLiQUFcTFWJUTZRG/310x430/f3b62ab6.jpeg?s=9fee028bc3dfa516f0c4212ba605a3903576db7a"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/5497750790",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "5497747847",
+      "title": "Leggenda Azzurra — Box Set Upper Deck",
+      "priceCents": 3900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_0179f_7RSR4cM6RMgeDXggGdMhji5t/310x430/fae82a96.jpeg?s=31a3f18f3e51d324eff93d07d9935996332a44d9"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/5497747847",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "2305703631",
+      "title": "Upper Deck 1995–96 Season NHL Hockey Trading Cards",
+      "priceCents": 8900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_01dc6_DxkSrpaaa1xzGRL1hLxnaabh/310x430/73836f96.jpeg?s=0e3078f24fdff7db263bd5d2952cb186fe5d5eb4"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/2305703631",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "2305700951",
+      "title": "Joe Montana “The Legend” — Box Set Upper Deck NFL",
+      "priceCents": 8900,
+      "condition": "Nuovo con cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/06_0209f_mewkK1At7XkFJ92JfvMSTbDD/310x430/c22bbbdb.jpeg?s=26b04582aea196b5c818552e19149bd4ce55559a"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/2305700951",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "2305680813",
+      "title": "Calcio LAMPO 1980 — Album Edizioni Flash",
+      "priceCents": 4900,
+      "condition": "Discrete",
+      "isNew": false,
+      "brand": "Flash",
+      "category": "album",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/01_0210b_hZP6baHvfdC78NpxW8JgmyTu/310x430/e66f46c6.jpeg?s=890d32a1863eaa3f1af6ef14fcf2404892c7801f"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/2305680813",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "2305671211",
+      "title": "1997–98 Upper Deck Swedish Hockey League — Collector’s Choice",
+      "priceCents": 7900,
+      "condition": "Ottime",
+      "isNew": false,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/03_02295_uKLdoyHqc8PBeVQQf2bLxL1r/310x430/7ed856b9.jpeg?s=905b19aa03c37044f2fbd34c37f4f55ebdb6f9a8"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/2305671211",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "2305668357",
+      "title": "USA Basketball 1994 — Set completo 1–90, Upper Deck, Michael Jordan",
+      "priceCents": 4900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/01_01886_PiHaZvww8NQWjFa5ymPkRX8k/310x430/cce60728.jpeg?s=4597aead109061f1280eac50d65e95546449aa88"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/2305668357",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "2305666531",
+      "title": "1993 Upper Deck MLB — Collezione incompleta",
+      "priceCents": 11900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/01_00f95_Kd7KGZ2t734VvvCN47iErim6/310x430/1074fec5.jpeg?s=ee9b826656381cf33d29e2cd921c531b65c8bb3a"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/2305666531",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "1078171063",
+      "title": "Upper Deck NBA ’94 — Raccolta completa",
+      "priceCents": 13900,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/02_0007b_bsH3rci7SUjswH8QX7EQXud2/310x430/e13b86bb.jpeg?s=f74e07fc411eff2bdb694130a1a0fd970234f73d"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/1078171063",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "1071595158",
+      "title": "Upper Deck — Box Set Mini Collection",
+      "priceCents": 4900,
+      "condition": "Nuovo con cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/05_00b4f_KVVaaS8fHF6JBdvsiREmFsWd/310x430/62f2f53f.jpeg?s=ced2970e160344797720879cb80594c34311c12a"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/1071595158",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "id": "1031277138",
+      "title": "NBA Upper Deck CC 1995–96 Serie 1 — Holograms H1–H9",
+      "priceCents": 4590,
+      "condition": "Nuovo senza cartellino",
+      "isNew": true,
+      "brand": "Upper Deck",
+      "category": "cards",
+      "size": "",
+      "images": [
+        "https://images1.vinted.net/t/01_00f16_dnrqmcoefJRvhLom7BrWx3xX/310x430/4394c518.jpeg?s=b95c6ed82bb98641b51f30423ee98e5cc6905853"
+      ],
+      "sourceUrl": "https://www.vinted.it/items/1031277138",
+      "verifiedOn": "2026-12-30"
+    }
+  ]
+}
