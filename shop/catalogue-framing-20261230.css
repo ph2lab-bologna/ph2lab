@@ -1,0 +1,37 @@
+/* One square frame and proportional fitting; original artwork stays untouched. */
+#drops .product-image{
+  aspect-ratio:1/1!important;
+  display:flex!important;
+  align-items:center;
+  justify-content:center;
+  padding:8px!important;
+  background:#fff!important;
+  overflow:hidden;
+}
+#drops .product-image img,
+#drops .product:hover .product-image img{
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  min-width:0;
+  min-height:0;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:scale(var(--catalogue-fit,1))!important;
+  transition:opacity .18s ease!important;
+}
+#drops .product:hover .product-image img{opacity:.94}
+body,#best,#collections,#drops,.intro-strip,.note-strip,.zelab-shop-link{
+  background:#000!important;
+  color:#fff!important;
+}
+.intro-strip h1,.intro-strip p,.intro-overline,.note-strip p,.note-strip b,
+.zelab-shop-link h2,.zelab-shop-link p,.zelab-shop-link .intro-overline{
+  color:#fff!important;
+}
+@media(max-width:700px){
+  #drops .product-image{aspect-ratio:1/1!important;padding:5px!important}
+  #drops .product-image img,#drops .product:hover .product-image img{
+    transform:scale(var(--catalogue-fit-mobile,var(--catalogue-fit,1)))!important;
+  }
+}

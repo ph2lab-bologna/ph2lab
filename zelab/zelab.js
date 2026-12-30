@@ -49,7 +49,6 @@
   function setContact(p) {
     const url = `https://ph2lab.com/zelab/?articolo=${p.id}`;
     const text = `Ciao, mi interessa ${p.title} (rif. ZL-${p.id}), prezzo indicato ${money(p.priceCents)}. Vorrei sapere se è disponibile e concordare pagamento e consegna.\n\n${url}`;
-    document.getElementById('detailWhatsapp').href = `https://wa.me/${data.settings.whatsapp}?text=${encodeURIComponent(text)}`;
     document.getElementById('detailEmail').href = `mailto:${data.settings.email}?subject=${encodeURIComponent('ZeLab — ' + p.title)}&body=${encodeURIComponent(text)}`;
   }
 

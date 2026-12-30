@@ -1,8 +1,7 @@
 {
   "settings": {
-    "email": "info@ph2lab.com",
-    "whatsapp": "393937570710",
-    "purchaseMode": "contact",
+    "email": "ph2lab@gmail.com",
+    "purchaseMode": "email-request",
     "verifiedOn": "2026-12-30",
     "hiddenIds": []
   },
