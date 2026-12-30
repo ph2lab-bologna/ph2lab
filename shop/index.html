@@ -452,7 +452,7 @@ function render(){
     const b=document.createElement('button');b.type='button';b.className='product'+(just?' product-just':' product-ph2');
     b.setAttribute('aria-label','Apri scheda '+p.title+', '+(just?'Just Bologna':'PH2 LAB')+', 19,90 euro');
     const image=document.createElement('div');image.className='product-image';
-    const img=document.createElement('img');img.src=p.image;img.alt='T-shirt '+p.title+(p.coverView==='rear'?' retro':' fronte');img.loading='lazy';img.decoding='async';img.style.setProperty('--catalogue-fit',String(Math.max(1,(p.coverScale||1.20)/1.20)));img.style.setProperty('--catalogue-fit-mobile',String(Math.max(1,(p.coverScaleMobile||p.coverScale||1.17)/1.17)));image.append(img);
+    const img=document.createElement('img');img.src=p.image;img.alt='T-shirt '+p.title+(p.coverView==='rear'?' retro':' fronte');img.loading='lazy';img.decoding='async';img.style.setProperty('--catalogue-fit',String(Math.max(1,(p.coverScale||1.20)/1.20)));img.style.setProperty('--catalogue-fit-mobile',String(Math.max(1,(p.coverScaleMobile||p.coverScale||1.17)/1.17)));if(p.title.startsWith('WRONG CITIES')){img.style.setProperty('--catalogue-fit','0.90');img.style.setProperty('--catalogue-fit-mobile','0.90');}else if(p.id==='art_ph202'){img.style.setProperty('--catalogue-fit','1.15');img.style.setProperty('--catalogue-fit-mobile','1.15');}image.append(img);
     const bar=document.createElement('div');bar.className='product-bar';
     const content=document.createElement('div');content.className='product-info';
     const title=document.createElement('strong');title.className='p-name';title.textContent=p.title;
